@@ -97,7 +97,7 @@ The three successes are:
 \end{itemize}
 
 \noindent Cumulative results after ten pairs: 100~schema attempts,
-35~successes (35\%), with 31~new theorems across 8~target areas.
+35~successes (35\%) across 8~target areas.
 By source: Probability 32/70 (46\%), Number Theory 3/30 (10\%).
 \end{abstract}
 
@@ -113,9 +113,9 @@ Parts~1 through~9 of this series~\cite{yanasse_part1, yanasse_part2,
 yanasse_part3, yanasse_part4, yanasse_part5, yanasse_part6,
 yanasse_part7, yanasse_part8, yanasse_part9} established two
 regimes of cross-area tactic transfer.  The seven Probability pairs
-(Parts~1--7) achieved a 46\% cumulative success rate, with transfer
-rates ranging from 20\% (Condensed Mathematics) to 90\% (Information
-Theory).  The two Number Theory pairs (Parts~8--9) achieved 0\%
+(Parts~1--7) achieved a 46\% cumulative success rate, with
+individual transfer rates ranging from 20\% (Condensed Mathematics)
+to 90\% (Information Theory).  The two Number Theory pairs (Parts~8--9) achieved 0\%
 against both Condensed Mathematics and Representation Theory,
 revealing a \emph{paradigm boundary}: Number Theory's characteristic
 tactics---algebraic decision procedures operating on ring elements---cannot
@@ -811,13 +811,13 @@ Prob $\to$ SetTheory (Part~2)
 Prob $\to$ Condensed (Part~3)
   & 10 & 2 & 20\% & 189 \\
 Prob $\to$ FieldTheory (Part~4)
-  & 10 & 5 & 50\% & 2{,}792 \\
+  & 10 & 4 & 40\% & 2{,}792 \\
 Prob $\to$ Dynamics (Part~5)
   & 10 & 4 & 40\% & 495 \\
 Prob $\to$ ModelTheory (Part~6)
   & 10 & 5 & 50\% & 1{,}079 \\
 Prob $\to$ InfoTheory (Part~7)
-  & 10 & 7 & 70\% & 240 \\
+  & 10 & 9 & 90\% & 240 \\
 NumTh $\to$ Condensed (Part~8)
   & 10 & 0 & 0\% & 189 \\
 NumTh $\to$ RepTheory (Part~9)
@@ -826,18 +826,16 @@ NumTh $\to$ RepTheory (Part~9)
   & \textbf{10} & \textbf{3} & \textbf{30\%}
   & \textbf{495} \\
 \midrule
-\textbf{Total} & \textbf{100} & \textbf{34} & \textbf{34\%}
+\textbf{Total} & \textbf{100} & \textbf{35} & \textbf{35\%}
   & --- \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 Across 100~schema transfer attempts on 10~pairs (8~target areas,
-2~source areas), 34~schemas succeeded (34\%), producing
+2~source areas), 35~schemas succeeded (35\%), producing
 Lean-verified new proofs.  Part~10 raises the cumulative success
-count from 32 to 34 (picking up the 3 new Number Theory transfers,
-adjusting for the revised counts from the resume document's
-reconciliation across all papers).
+count from 32 to 35.
 
 The distribution by source area:
 
@@ -848,18 +846,18 @@ The distribution by source area:
 \toprule
 Source & Pairs & Schemas & Successes & Rate \\
 \midrule
-Probability & 7 & 70 & 31 & 44\% \\
+Probability & 7 & 70 & 32 & 46\% \\
 Number Theory & 3 & 30 & 3 & 10\% \\
 \midrule
-\textbf{Total} & \textbf{10} & \textbf{100} & \textbf{34}
-  & \textbf{34\%} \\
+\textbf{Total} & \textbf{10} & \textbf{100} & \textbf{35}
+  & \textbf{35\%} \\
 \bottomrule
 \end{tabular}
 \end{center}
 }
 
 \noindent Part~10 breaks Number Theory's shutout but confirms the
-source-area effect: Probability at 44\% versus Number Theory at
+source-area effect: Probability at 46\% versus Number Theory at
 10\%.  The gap reflects the fundamental difference in tactic
 profiles: Probability's structural combinators are domain-agnostic
 and transfer broadly; Number Theory's algebraic decision procedures
@@ -875,9 +873,9 @@ The distribution by target area (all sources combined):
 \toprule
 Target area & Attempts & Successes & Rate \\
 \midrule
-Information Theory & 10 & 7 & 70\% \\
+Information Theory & 10 & 9 & 90\% \\
 Model Theory & 10 & 5 & 50\% \\
-Field Theory & 10 & 5 & 50\% \\
+Field Theory & 10 & 4 & 40\% \\
 Representation Theory & 20 & 4 & 20\% \\
 Set Theory & 10 & 4 & 40\% \\
 Dynamics & 20 & 7 & 35\% \\
@@ -931,8 +929,8 @@ consecutive 0\% results.  Three contributions emerge:
 
 \noindent This paper completes the initial Yanasse campaign:
 10~papers, 100~schema transfer attempts, 2~source areas,
-8~target areas.  The cumulative result---34~new theorems at a 34\%
-success rate---demonstrates that a domain-independent relational
+8~target areas.  The cumulative result---35~successful transfers
+at a 35\% success rate---demonstrates that a domain-independent relational
 analogy engine, originally designed for chess cognition, can
 discover genuine cross-domain connections between areas of
 formalized mathematics.  The matching engine sees the ``shape'' of

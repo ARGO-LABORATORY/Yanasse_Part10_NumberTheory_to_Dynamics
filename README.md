@@ -56,16 +56,16 @@ Part 5 (Probability &rarr; Dynamics) achieved 40% via structural combinators tar
 | Prob &rarr; RepresentationTheory (Part 1) | 4/10 | 40% |
 | Prob &rarr; SetTheory (Part 2) | 4/10 | 40% |
 | Prob &rarr; Condensed (Part 3) | 2/10 | 20% |
-| Prob &rarr; FieldTheory (Part 4) | 5/10 | 50% |
+| Prob &rarr; FieldTheory (Part 4) | 4/10 | 40% |
 | Prob &rarr; Dynamics (Part 5) | 4/10 | 40% |
 | Prob &rarr; ModelTheory (Part 6) | 5/10 | 50% |
-| Prob &rarr; InformationTheory (Part 7) | 7/10 | 70% |
+| Prob &rarr; InformationTheory (Part 7) | 9/10 | 90% |
 | NumTh &rarr; Condensed (Part 8) | 0/10 | 0% |
 | NumTh &rarr; RepresentationTheory (Part 9) | 0/10 | 0% |
 | **NumTh &rarr; Dynamics (Part 10)** | **3/10** | **30%** |
-| **Total** | **34/100** | **34%** |
+| **Total** | **35/100** | **35%** |
 
-By source: Probability 31/70 (44%), Number Theory 3/30 (10%). This completes the initial Yanasse campaign: 10 papers, 100 schema transfer attempts, 2 source areas, 8 target areas.
+By source: Probability 32/70 (46%), Number Theory 3/30 (10%). This completes the initial Yanasse campaign: 10 papers, 100 schema transfer attempts, 2 source areas, 8 target areas.
 
 ## Citation
 
