@@ -802,7 +802,7 @@ rather than early termination at the type-class barrier.
 \label{tab:cumulative}
 \begin{tabular}{@{}lcccl@{}}
 \toprule
-Pair & Schemas & Successes & Rate & Pool \\
+Pair & Schemas & Successes & Rate & Pool$^*$ \\
 \midrule
 Prob $\to$ RepTheory (Part~1)
   & 10 & 4 & 40\% & 672 \\
@@ -830,6 +830,10 @@ NumTh $\to$ RepTheory (Part~9)
   & --- \\
 \bottomrule
 \end{tabular}
+
+\smallskip\noindent{\footnotesize $^*$Pool = number of proof states
+in the target area's Mathlib corpus, against which each source proof
+is matched.}
 \end{table}
 
 Across 100~schema transfer attempts on 10~pairs (8~target areas,
